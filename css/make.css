@@ -116,8 +116,8 @@ html .series-desc-line,html .series-desc-line *{font-weight:400!important}
 /* rewind·물레 섹션 타이틀 굵기 700 */
 html .hero-focus-left h2,html .wc-h{font-weight:700!important}
 
-/* Tighter rail at 2560px, with more breathing room beside the label. */
-@media(min-width:2400px) and (max-width:2999px){.hero-rail{width:80px;height:280px;padding-inline:0}.hero-rail::before{width:8px;height:8px}}
+/* 2560px: tighter rail, and fixed heading sizes for the focus copy and clay headlines. */
+@media(min-width:2400px) and (max-width:2999px){.hero-rail{width:80px;height:280px;padding-inline:0}.hero-rail::before{width:8px;height:8px}.hero-focus-left h2{font-size:64px}.wc .wc-h{font-size:56px}}
 
 /* The expanded label is centered in the hero; the same rail narrows on scroll. */
 @media(min-width:768px){
