@@ -130,7 +130,7 @@ html .hero-focus-left h2,html .wc-h{font-weight:700!important}
   transition:width .18s ease,padding .18s ease,opacity .4s ease!important;
  }
 }
-@media(min-width:1800px) and (max-width:2399px){html body .hero-rail{--rail-gap:28px}}
+@media(min-width:1800px) and (max-width:2399px){html body .hero-rail{--rail-gap:44px}}
 @media(min-width:2400px) and (max-width:2999px){html body .hero-rail{--rail-gap:32px;--rail-x-scale:.75;--rail-y-scale:.7875}}
 @media(min-width:3000px){html body .hero-rail{--rail-gap:32px}}
 
